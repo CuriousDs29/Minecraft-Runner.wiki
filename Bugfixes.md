@@ -1,0 +1,1 @@
+MinecraftRunner 2.0 has a bug where the points go back after it reach's level four and all entries  go back to catus but the fix was made and now it better in version 3.0 alpha 2
