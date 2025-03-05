@@ -1,5 +1,6 @@
 Table of contents
-1.Minerun 1.0
+
+1. Minerun 1.0
 
 2. bugfixes
 
