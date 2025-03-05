@@ -1,0 +1,1 @@
+MinecraftRunner 2.0 is the latest release so far, but is little different than 1.0, it removed title screen / loading screen because it was not that fast, It made all enemies sprites give the player a game over screen. It added more backgrounds and levels and a buggy points system.
