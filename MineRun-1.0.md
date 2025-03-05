@@ -1,0 +1,1 @@
+The first version of the game where there is only the sprites and one background. There is also a removed feature were   there was a loading screen but was later removed in 2.0 but will be added in 3.0 or 4.0 in a later time period. here are some images showcasing the version of the game/  
