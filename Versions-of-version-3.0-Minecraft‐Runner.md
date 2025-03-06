@@ -1,3 +1,5 @@
+
+![cheat code](https://github.com/user-attachments/assets/356fa7e4-2c59-4b18-8b0f-aaf13f559a2c)
 Game name changed from MinecraftRunner to Minecraft-Runner, there is still a bugfix that will be fixed with the levels, added the Minecraft PS4 and Xbox 360 edition enemy to the game still in progress, new way to collect points, added the diamond but still in progress. Version 3.0 alpha 1 is the first prerelease to the game released on Tuesday fourth of March 2025, then came with the next alpha build alpha 2 which was released somewhere this week, alpha 3 released this week and then alpha 4 maybe released yesterday. There a cheat I created in the game but that was later removed because it goes in the 3 or fourth level. Here are some images of version 3.0.
 
 
